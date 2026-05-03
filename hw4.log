@@ -1,0 +1,41 @@
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  May  3 18:22 2026
+VCD+ Writer T-2022.06-SP2_Full64 Copyright (c) 1991-2022 by Synopsys Inc.
+GENERATED Time=150.0 ns address=d7b9 data_in=6c expected=06c
+GENERATED Time=150.0 ns address=4e56 data_in=e3 expected=1e3
+GENERATED Time=150.0 ns address=7ab4 data_in=17 expected=017
+GENERATED Time=150.0 ns address=305e data_in=45 expected=145
+GENERATED Time=150.0 ns address=3f70 data_in=65 expected=065
+GENERATED Time=150.0 ns address=0dce data_in=1e expected=01e
+GENERATED Time=150.0 ns address=2d29 data_in=ee expected=0ee
+GENERATED Time=150.0 ns address=2971 data_in=07 expected=107
+GENERATED Time=150.0 ns address=9b1b data_in=57 expected=157
+GENERATED Time=150.0 ns address=9b40 data_in=0d expected=10d
+Time=2350.0 ns address=d7b9 data_out=06c
+Time=2550.0 ns address=4e56 data_out=1e3
+Time=2750.0 ns address=7ab4 data_out=017
+Time=2950.0 ns address=305e data_out=145
+Time=3150.0 ns address=3f70 data_out=065
+Time=3350.0 ns address=0dce data_out=01e
+Time=3550.0 ns address=2d29 data_out=0ee
+Time=3750.0 ns address=2971 data_out=107
+Time=3950.0 ns address=9b1b data_out=157
+Time=4150.0 ns address=9b40 data_out=10d
+PASS Time=4150.0 ns address=d7b9 expected=06c actual=06c
+PASS Time=4150.0 ns address=4e56 expected=1e3 actual=1e3
+PASS Time=4150.0 ns address=7ab4 expected=017 actual=017
+PASS Time=4150.0 ns address=305e expected=145 actual=145
+PASS Time=4150.0 ns address=3f70 expected=065 actual=065
+PASS Time=4150.0 ns address=0dce expected=01e actual=01e
+PASS Time=4150.0 ns address=2d29 expected=0ee actual=0ee
+PASS Time=4150.0 ns address=2971 expected=107 actual=107
+PASS Time=4150.0 ns address=9b1b expected=157 actual=157
+PASS Time=4150.0 ns address=9b40 expected=10d actual=10d
+Time=4150.0 ns Total errors=0
+$finish called from file "test.sv", line 119.
+$finish at simulation time  4350.0 ns
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 4350000 ps
+CPU Time:      0.360 seconds;       Data structure size:   0.0Mb
+Sun May  3 18:22:54 2026
